@@ -31,7 +31,7 @@ SECRET_KEY = 'django-insecure-zl#1hv7c8y-%lh5dpatjmw4nxjl23yizyn@sv18c4ymn2%yure
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [".onrender.com", "localhost", "127.0.0.1"]
 
 
 # Application definition
@@ -46,7 +46,10 @@ INSTALLED_APPS = [
     'rest_framework',
     'api',
 ]
-CORS_ALLOWED_ORIGINS = ["http://localhost:3000"]
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:3000",
+    "https://homestay-frontend-mu.vercel.app",
+]
 MIDDLEWARE = [
     'corsheaders.middleware.CorsMiddleware',
     'django.middleware.security.SecurityMiddleware',
