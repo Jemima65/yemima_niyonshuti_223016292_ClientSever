@@ -40,7 +40,7 @@ class SupabaseAuthentication(BaseAuthentication):
                 audience="authenticated",
             )
         except Exception as e:
-            print("JWT ERROR:", type(e).__name__, e)
+            
             raise AuthenticationFailed("Invalid or expired token.")
         user_id = payload["sub"]
         profile = Profile.objects.filter(id=user_id).first()
